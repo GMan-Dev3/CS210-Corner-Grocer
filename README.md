@@ -16,7 +16,7 @@ I think one of my stronger decisions was organizing the program around the Groce
 One improvement I would consider is making the item search less sensitive to capitalization. Currently, the program expects the user's entry to match the item name stored in the input file. Allowing searches such as "beets" and "Beets" to return the same result would make the application more convenient. I would also consider improving file-error handling so the program responds more clearly when required data is unavailable.
 
 
-## Challenges and Proble-Solving
+## Challenges and Problem-Solving
 
 File handling and debugging were probably the most challenging parts of this project. At one point, the program compiled successfully but only processed the first item in the input file. After reviewing the reading loop and checking the placement of the closing braces, I discovered that the file was being closed before the remaining records could be processed. Correcting that issue allowed the program to read the entire file. Working through those errors reinforced the importance of testing functionality rather than assuming a successful compilation means everything works correctly.
 
